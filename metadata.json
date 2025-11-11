@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of CyberSleuth AI",
+  "description": "An AI-powered cybersecurity tool that identifies potential web vulnerabilities and discovers the original IP address of web servers, bypassing common proxy services.",
+  "requestFramePermissions": []
+}
